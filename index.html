@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Portfolio</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(120deg,#1e3c72,#2a5298);
+color:white;
+overflow-x:hidden;
+}
+
+/* Header */
+
+header{
+text-align:center;
+padding:40px;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(5px);
+}
+
+header h1{
+font-size:40px;
+margin:0;
+}
+
+header p{
+font-size:18px;
+color:#ddd;
+}
+
+/* Sections */
+
+section{
+width:80%;
+margin:30px auto;
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:12px;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+section:hover{
+transform:scale(1.03);
+}
+
+h2{
+color:#ffdd57;
+}
+
+/* Skills */
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+padding:8px;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:15px;
+background:rgba(0,0,0,0.4);
+margin-top:30px;
+}
+
+/* Falling Leaves Animation */
+
+.leaf{
+position:fixed;
+top:-50px;
+width:20px;
+height:20px;
+background:linear-gradient(green,lightgreen);
+border-radius:50% 0;
+opacity:0.8;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(0) rotate(0deg);
+}
+100%{
+transform:translateY(100vh) rotate(360deg);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Abubakar Zahid</h1>
+<p>BSCS Student | Web Developer | Programmer</p>
+</header>
+
+<section>
+<h2>About Me</h2>
+<p>
+I am a BSCS student passionate about programming, web development, and technology.
+I enjoy learning new technologies and building modern websites.
+My goal is to become a professional software developer.
+</p>
+</section>
+
+<section>
+<h2>Skills</h2>
+<ul>
+<li>HTML & CSS</li>
+<li>JavaScript</li>
+<li>Python Programming</li>
+<li>Database (SQL)</li>
+</ul>
+</section>
+
+<section>
+<h2>Projects</h2>
+<p>Portfolio Website</p>
+<p>Calculator Application</p>
+<p>Student Management System</p>
+</section>
+
+<section>
+<h2>Contact Information</h2>
+<p>Email: 27921@riphahfsd.edu.pk</p>
+<p>Phone: +9233476287655</p>
+</section>
+
+<footer>
+<p>© 2026 Abubakar Zahid | Portfolio Website</p>
+</footer>
+
+<script>
+
+/* Generate Falling Leaves */
+
+for(let i=0;i<20;i++){
+
+let leaf=document.createElement("div");
+leaf.classList.add("leaf");
+
+leaf.style.left=Math.random()*100+"vw";
+leaf.style.animationDuration=(5+Math.random()*5)+"s";
+leaf.style.opacity=Math.random();
+
+document.body.appendChild(leaf);
+
+}
+
+</script>
+
+</body>
+</html>
